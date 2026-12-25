@@ -1,6 +1,0 @@
-{
-  "name": "FaunaCards",
-  "description": "Plateforme de simulation interactive en crédits virtuels dédiée aux cartes animales sur cycle de 7 jours, avec parrainage, retraits automatiques simulés et tableau de bord administrateur.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
